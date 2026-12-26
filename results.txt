@@ -1,0 +1,107 @@
+$ python3 search.py bank
+templates: 250
+
+$ python3 search.py washington
+samples 14745600 duration_s 3600.0 nan 0 inf 0 zeros 0 std 4.321903034644801e-19
+longest run of identical samples: 1
+ASD at 50/100/200/300 Hz: [1.0240620249838453e-23, 4.555057460773184e-24, 3.016651820785806e-24, 3.627538376307164e-24]
+loudest moments (s from start, whitened sigma):
+    2540.300   10.09
+    1760.007    8.78
+    2890.438    5.32
+    3579.339    5.15
+    1828.143    5.00
+    2592.681    4.98
+    2281.786    4.96
+    1262.769    4.92
+    2092.261    4.88
+    3592.542    4.79
+     942.452    4.75
+    1816.875    4.69
+    2192.304    4.69
+    1905.069    4.67
+     234.015    4.66
+     379.147    4.66
+     765.507    4.66
+    2764.199    4.66
+    1646.268    4.66
+      64.276    4.63
+template 0 of 250 triggers 16
+template 25 of 250 triggers 490
+template 50 of 250 triggers 870
+template 75 of 250 triggers 1265
+template 100 of 250 triggers 1656
+template 125 of 250 triggers 2050
+template 150 of 250 triggers 2479
+template 175 of 250 triggers 2952
+template 200 of 250 triggers 3367
+template 225 of 250 triggers 3904
+triggers: 4220 -> trig_washington.npy
+top 10 by reweighted SNR (time, snr, chi2r, newsnr, m1, m2):
+   2540.3008  15.06  2.01  11.70 81.6 20.4
+   1760.0044  14.05  3.37   8.55 27.6 27.6
+   1679.9082   6.27  0.66   6.27 8.0 5.3
+   3452.3472   6.14  0.74   6.14 48.3 16.1
+   2808.4575   6.13  0.88   6.13 6.4 6.4
+    351.5547   6.06  0.73   6.06 6.2 6.2
+   1173.9937   6.04  0.83   6.04 8.8 8.8
+   1250.3110   6.03  0.88   6.03 6.5 6.5
+   1667.6206   6.01  0.99   6.01 8.1 8.1
+    192.2710   6.03  1.04   5.97 24.9 6.2
+
+$ python3 search.py louisiana
+samples 14745600 duration_s 3600.0 nan 0 inf 0 zeros 0 std 4.321917110027002e-19
+longest run of identical samples: 1
+ASD at 50/100/200/300 Hz: [1.0291265854057355e-23, 4.358575521882531e-24, 2.9969718696808685e-24, 3.590215323151255e-24]
+loudest moments (s from start, whitened sigma):
+    1340.200   21.05
+    3120.700   12.91
+    1759.998    6.11
+    1669.486    5.24
+    3036.947    5.22
+     903.655    5.14
+     355.231    5.12
+    2994.221    5.01
+     591.699    5.00
+    1842.430    4.98
+     121.720    4.95
+    3371.503    4.95
+     706.735    4.95
+    3192.680    4.92
+    2380.030    4.90
+     708.500    4.89
+     336.577    4.86
+     680.520    4.81
+     483.402    4.77
+    1390.193    4.76
+template 0 of 250 triggers 13
+template 25 of 250 triggers 442
+template 50 of 250 triggers 922
+template 75 of 250 triggers 1392
+template 100 of 250 triggers 1918
+template 125 of 250 triggers 2440
+template 150 of 250 triggers 3015
+template 175 of 250 triggers 3565
+template 200 of 250 triggers 4109
+template 225 of 250 triggers 4553
+triggers: 4922 -> trig_louisiana.npy
+top 10 by reweighted SNR (time, snr, chi2r, newsnr, m1, m2):
+   3120.7012  24.52  1.73  20.31 120.5 30.1
+   1340.2007  29.46  5.26  14.40 66.8 33.4
+   1759.9966  10.37  1.92   8.21 45.1 15.0
+   1566.9253   6.46  0.53   6.46 10.7 10.7
+   1887.3989   6.17  0.99   6.17 9.9 9.9
+   2941.8472   6.10  0.85   6.10 31.1 10.4
+   3034.9385   6.03  0.59   6.03 18.6 6.2
+    588.6743   6.03  0.91   6.03 7.0 7.0
+   2053.9102   5.96  0.91   5.96 7.1 7.1
+     92.3306   5.94  0.95   5.94 13.4 13.4
+
+$ python3 match.py
+zero-lag candidates 2; shifts 3599; background pairs 1284; loudest background 12.76
+stat  11.46 W  1760.0044 L  1759.9971 snr 14.05/10.43 chi2r 3.37/2.30 delay  -7.3 ms  false pairs 2  p 0.00083  m 27.6+27.6
+stat   7.20 W  1299.9453 L  1299.9546 snr  5.01/ 5.18 chi2r 0.91/1.01 delay  +9.3 ms  false pairs 555  p 0.15444  m 19.7+19.7
+
+$ python3 check.py
+MET: both sites heard it, 7.3 ms apart
+
